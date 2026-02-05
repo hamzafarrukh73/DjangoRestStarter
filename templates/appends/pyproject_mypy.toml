@@ -1,0 +1,17 @@
+[tool.mypy]
+plugins = ["mypy_django_plugin.main", "mypy_drf_plugin.main"]
+strict = true
+ignore_missing_imports = true
+exclude = ["manage.py", "migrations/"]
+
+[[tool.mypy.overrides]]
+module = ["config.settings.*"]
+disable_error_code = ["attr-defined", "no-redef", "name-defined"]
+
+[[tool.mypy.overrides]]
+module = "*.tests.*"
+disallow_untyped_defs = false
+check_untyped_defs = true
+
+[tool.django-stubs]
+django_settings_module = "config.settings"

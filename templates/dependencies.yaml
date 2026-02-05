@@ -1,0 +1,39 @@
+production:
+  - django
+  - django-unfold
+  - django-environ
+  - django-split-settings
+  - django-cors-headers
+  - django-model-utils
+  - django-health-check
+  - django-filter
+  - django-redis
+  - hiredis
+  - psycopg
+  - djangorestframework
+  - drf-auth-kit[all]
+  - drf-access-policy
+  - djangorestframework-simplejwt
+  - python-json-logger
+  - gunicorn
+  - whitenoise
+
+development:
+  - ruff
+  - mypy
+  - django-stubs[compatible-mypy]
+  - djangorestframework-stubs
+  - types-factory-boy
+  - types-pyyaml
+  - types-requests
+  - bandit
+  - django-debug-toolbar
+  - django-extensions
+  - nplusone
+  - drf-spectacular
+  - drf-spectacular-sidecar
+  - pre-commit
+  - pytest-django
+  - pytest-factoryboy
+  - pytest-cov
+  - pytest-xdist
